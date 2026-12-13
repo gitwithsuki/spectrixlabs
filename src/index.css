@@ -1,0 +1,65 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url('/fonts/inter-var.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Space Grotesk';
+  font-style: normal;
+  font-weight: 300 700;
+  font-display: swap;
+  src: url('/fonts/space-grotesk-var.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 100 800;
+  font-display: swap;
+  src: url('/fonts/jetbrains-mono-var.woff2') format('woff2');
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-midnight-950 text-slate-200 font-sans antialiased;
+  }
+
+  ::selection {
+    @apply bg-volt-400/30 text-white;
+  }
+}
+
+@layer components {
+  .glass-card {
+    @apply bg-midnight-800/60 backdrop-blur-xl border border-white/10 rounded-2xl;
+  }
+
+  .section-heading-tag {
+    @apply font-mono text-xs uppercase tracking-[0.3em] text-volt-400;
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #060b18;
+}
+::-webkit-scrollbar-thumb {
+  background: #16233f;
+  border-radius: 8px;
+  border: 2px solid #060b18;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #164e63;
+}
